@@ -1,0 +1,24 @@
+{
+  "name": "baldursgate-go1.26-codex",
+  "build": {
+    "dockerfile": "../shared/Dockerfile",
+    "context": "..",
+    "args": {
+      "GO_VERSION": "1.26-bookworm"
+    }
+  },
+  "features": {
+    "ghcr.io/devcontainers/features/node:1": {
+      "version": "22"
+    }
+  },
+  "postCreateCommand": "../shared/post-create.sh",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "golang.go",
+        "ms-azuretools.vscode-docker"
+      ]
+    }
+  }
+}
